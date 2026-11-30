@@ -1,6 +1,7 @@
 // Entry for the make.fun bounty "Review Your Human, In One Line".
 // The program writes a single line (125 characters, two-star rating)
-// to /output/entry.txt. No trailing newline: the gate counts characters.
+// to /output/entry.txt. No trailing newline: the gate counts characters,
+// so the file holds exactly the line and nothing else.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
